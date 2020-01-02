@@ -1,0 +1,1 @@
+Installing MagicMirror² on your Raspberry Pi Zero W
