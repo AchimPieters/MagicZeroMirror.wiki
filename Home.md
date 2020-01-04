@@ -2,4 +2,6 @@
 
 # Raspberry Pi Zero W MagicMirror² Installation Guide
 
+1. Preparing Hardware
 
+2. Installing MagicMirror² on your Raspberry Pi Zero W
